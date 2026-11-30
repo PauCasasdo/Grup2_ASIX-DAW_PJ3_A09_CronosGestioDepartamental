@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Control d'accessos</title>
+</head>
+
+<body>
+    <div>
+        <hr>
+            <h2>Seguretat - Joel</h2>
+            <nav>
+                <a href="../index.html">Inicio</a>
+                <a href="./inventario.html">Inventario</a>
+                <a href="./escenaris.html">Escenarios</a>
+                <a href="./rrhh.html">Recursos Humanos</a>
+                <a href="./entradas.html">Entradas</a>
+
+            </nav>
+        <hr> <br><br>
+    </div>
+
+    <table border="1" class="taula">
+
+        <tr>
+            <th>Zona Restringida ↕</th>
+            <th>Punt d'Accés ↕</th>
+            <th>Hora de Lectura ↕</th>
+            <th>Nom del Visitant ↕</th>
+            <th>Tipus d'Acreditació ↕</th>
+            <th>Resultat Validació ↕</th>
+        </tr>
+
+        <tr>
+            <td rowspan="4" class="zona">Zona VIP</td>
+            <td>Porta Nord</td>
+            <td>21:30</td>
+            <td>Marc García</td>
+            <td>VIP</td>
+            <td class="correcte"><i class="fa-solid fa-circle-check"></i> Accés Autoritzat</td>
+        </tr>
+
+        <tr>
+            <td>Porta Sud</td>
+            <td>21:35</td>
+            <td>Laura Pérez</td>
+            <td>Premsa</td>
+            <td class="denegat"><i class="fa-solid fa-circle-xmark"></i> Accés Denegat</td>
+        </tr>
+
+        <tr>
+            <td>Entrada Principal</td>
+            <td>21:42</td>
+            <td>Jordi López</td>
+            <td>VIP</td>
+            <td class="correcte"><i class="fa-solid fa-circle-check"></i> Accés Autoritzat</td>
+        </tr>
+
+        <tr>
+            <td>Porta Nord</td>
+            <td>21:50</td>
+            <td>Anna Martí</td>
+            <td>VIP</td>
+            <td class="caducat"><i class="fa-solid fa-clock"></i> Caducat</td>
+        </tr>
+
+        <tr>
+            <td rowspan="3" class="zona">Backstage</td>
+            <td>Escales A</td>
+            <td>22:00</td>
+            <td>David Sánchez</td>
+            <td>Artista</td>
+            <td class="correcte"><i class="fa-solid fa-circle-check"></i> Accés Autoritzat</td>
+        </tr>
+
+        <tr>
+            <td>Porta Lateral</td>
+            <td>22:05</td>
+            <td>Paula Ruiz</td>
+            <td>Staff</td>
+            <td class="denegat"><i class="fa-solid fa-circle-xmark"></i> Accés Denegat</td>
+        </tr>
+
+        <tr>
+            <td>Escales A</td>
+            <td>22:12</td>
+            <td>Eric Torres</td>
+            <td>Artista</td>
+            <td class="correcte"><i class="fa-solid fa-circle-check"></i> Accés Autoritzat</td>
+        </tr>
+
+        <tr>
+            <td rowspan="3" class="zona">Camerinos</td>
+            <td>Porta 3</td>
+            <td>22:20</td>
+            <td>Clara Fernández</td>
+            <td>Artista</td>
+            <td class="correcte"><i class="fa-solid fa-circle-check"></i> Accés Autoritzat</td>
+        </tr>
+
+        <tr>
+            <td>Ascensor 3</td>
+            <td>22:25</td>
+            <td>Pol Romero</td>
+            <td>Staff</td>
+            <td class="caducat"><i class="fa-solid fa-clock"></i> Caducat</td>
+        </tr>
+
+        <tr>
+            <td>Porta 3</td>
+            <td>22:30</td>
+            <td>Maria Soler</td>
+            <td>VIP</td>
+            <td class="denegat"><i class="fa-solid fa-circle-xmark"></i> Accés Denegat</td>
+        </tr>
+
+    </table>
+
+    <h2>2. Sol·licitud de Passi VIP</h2>
+
+    <form action="#" method="post" class="formulari">
+
+        <p>
+            <label for="codi">Codi d'autorització:</label>
+            <input type="password" id="codi" name="codi"
+                   maxlength="8" minlength="8"
+                   pattern="[0-9]{8}" required>
+        </p>
+
+        <p>
+            <label for="email">Email del convidat:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="exemple@gmail.com" required>
+        </p>
+
+        <p>Zones permeses:</p>
+
+        <div class="zones">
+            <input type="checkbox" id="camerinos" name="zones[]" value="Camerinos">
+            <label for="camerinos">Camerinos</label>
+
+            <input type="checkbox" id="escenari" name="zones[]" value="Escenari">
+            <label for="escenari">Escenari</label>
+
+            <input type="checkbox" id="vip" name="zones[]" value="Zona VIP">
+            <label for="vip">Zona VIP</label>
+
+            <input type="checkbox" id="premsa" name="zones[]" value="Premsa">
+            <label for="premsa">Premsa</label>
+        </div>
+
+        <p>Color de la polsera:</p>
+
+        <div class="colors">
+            <input type="radio" id="vermell" name="color" value="Vermell" required>
+            <label for="vermell">Vermell</label>
+
+            <input type="radio" id="blau" name="color" value="Blau">
+            <label for="blau">Blau</label>
+
+            <input type="radio" id="verd" name="color" value="Verd">
+            <label for="verd">Verd</label>
+
+            <input type="radio" id="groc" name="color" value="Groc">
+            <label for="groc">Groc</label>
+
+            <input type="radio" id="negre" name="color" value="Negre">
+            <label for="negre">Negre</label>
+        </div>
+
+        <p>
+            <input type="submit" value="Autoritzar Passi VIP" class="boto">
+        </p>
+
+    </form>
+
+    <footer>
+        <p>Cronos Staff Portal</p>
+    </footer>
+    
+</body>
+</html>

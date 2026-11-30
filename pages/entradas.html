@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronos - Atención al Cliente</title>
+</head>
+
+<body>
+
+    <div>
+        <hr>
+            <h2>Entradas - Eric</h2>
+            <nav>
+                <a href="../index.html">Inicio</a>
+                <a href="./inventario.html">Inventario</a>
+                <a href="./rrhh.html">Recursos Humanos</a>
+                <a href="./seguretat.html">Seguretat</a>
+                <a href="./entradas.html">Entradas</a>
+            </nav>
+        <hr><br><br>
+    </div>
+
+    <main>
+
+        <!-- PRIMERA SECCION: TABLA DE VENTAS -->
+
+        <section>
+            <h2>Resumen de Ventas por Tipo</h2>
+            <p>Listado de las últimas entradas vendidas en el festival.</p>
+
+            <table border="1">
+
+                <thead>
+                    <tr>
+                        <th colspan="6">Datos Económicos</th>
+                    </tr>
+
+                    <tr>
+                        <th>ID Transacción ↑ ↓</th>
+                        <th>Hora ↑ ↓</th>
+                        <th>Canal de Venta ↑ ↓</th>
+                        <th>Tipo de Entrada ↑ ↓</th>
+                        <th>Método de Pago ↑ ↓</th>
+                        <th>Importe Final ↑ ↓</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>A001</td>
+                        <td>10:15</td>
+                        <td>Web</td>
+                        <td>General</td>
+                        <td>Tarjeta</td>
+                        <td>50 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>A002</td>
+                        <td>10:30</td>
+                        <td>Taquilla</td>
+                        <td>VIP</td>
+                        <td>Efectivo</td>
+                        <td>80 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>A003</td>
+                        <td>11:00</td>
+                        <td>App</td>
+                        <td>Early Bird</td>
+                        <td>PayPal</td>
+                        <td>35 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>A004</td>
+                        <td>11:25</td>
+                        <td>Web</td>
+                        <td>General</td>
+                        <td>Tarjeta</td>
+                        <td>50 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>A005</td>
+                        <td>12:10</td>
+                        <td>App</td>
+                        <td>VIP</td>
+                        <td>PayPal</td>
+                        <td>120 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>A006</td>
+                        <td>12:45</td>
+                        <td>Taquilla</td>
+                        <td>Early Bird</td>
+                        <td>Efectivo</td>
+                        <td>35 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>A007</td>
+                        <td>13:20</td>
+                        <td>Web</td>
+                        <td>General</td>
+                        <td>Tarjeta</td>
+                        <td>50 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>A008</td>
+                        <td>14:00</td>
+                        <td>App</td>
+                        <td>VIP</td>
+                        <td>PayPal</td>
+                        <td>80 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>A009</td>
+                        <td>14:35</td>
+                        <td>Web</td>
+                        <td>Early Bird</td>
+                        <td>Tarjeta</td>
+                        <td>35 €</td>
+                    </tr>
+
+                    <tr>
+                        <td>A010</td>
+                        <td>15:00</td>
+                        <td>Taquilla</td>
+                        <td>General</td>
+                        <td>Efectivo</td>
+                        <td>60 €</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <th colspan="5">Total:</th>
+                        <th>595 €</th>
+                    </tr>
+                </tfoot>
+
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- SEGUNDA SECCION: FORMULARIO -->
+
+        <section>
+            <h2>Reclamación de Usuario</h2>
+            <p>Formulario para comunicar problemas con la compra de entradas.</p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Datos del cliente</legend>
+
+                    <p>
+                        <label for="pedido">Número de pedido:</label>
+                        <input type="text" id="pedido" name="pedido"
+                        inputmode="numeric" pattern="[0-9]{1,10}"
+                        maxlength="10" required>
+                    </p>
+
+                    <p>
+                        <label for="fecha">Fecha de compra:</label>
+                        <input type="date" id="fecha" name="fecha">
+                    </p>
+
+                    <p>
+                        <label for="correo">Correo electrónico:</label>
+                        <input type="email" id="correo" name="correo"
+                        placeholder="nomClient@correu.com" required>
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Datos de la reclamación</legend>
+
+                    <p>
+                        <label for="motivo">Motivo de la reclamación:</label>
+                        <select id="motivo" name="motivo" required>
+                            <option value="">Selecciona un motivo</option>
+                            <option value="entrada">Problema con la entrada</option>
+                            <option value="pago">Problema con el pago</option>
+                            <option value="compra">Problema con la compra</option>
+                            <option value="otro">Otros</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="descripcion">Describe tu problema:</label>
+                        <br>
+                        <textarea id="descripcion" name="descripcion"
+                        rows="5" cols="40"
+                        placeholder="Explica aquí tu problema..."
+                        required></textarea>
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Enviar reclamación</button>
+                <button type="reset">Borrar formulario</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Cronos Staff Portal</p>
+    </footer>
+
+</body>
+</html>

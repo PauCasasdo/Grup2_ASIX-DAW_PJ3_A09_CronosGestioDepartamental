@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Departamento de Recursos Humanos </title>
+</head>
+
+<body>
+    <div>
+        <hr>
+            <h2>Recursos Humanos - Gerard</h2>
+            <nav>
+                <a href="../index.html">Inicio</a>
+                <a href="./inventario.html">Inventario</a>
+                <a href="./escenaris.html">Escenarios</a>
+                <a href="./seguretat.html">Seguretat</a>
+                <a href="./entradas.html">Entradas</a>
+
+            </nav>
+        <hr> <br><br>
+    </div>
+    <main>
+        <section>
+
+            <h2>Estado Actual: Quadrant de Torns setmanal</h2>
+            <p>Disponibilidad semanal del personal. Las flechas simulan la ordenación.</p>
+
+            <table border="1">
+                <caption>Quadrante de turnos setmanal</caption>
+
+                <thead>
+                    <tr>
+                        <th>Trabajador ↕</th>
+                        <th>Lunes ↕</th>
+                        <th>Martes ↕</th>
+                        <th>Miércoles ↕</th>
+                        <th>Jueves ↕</th>
+                        <th>Viernes ↕</th>
+                        <th>Sábado ↕</th>
+                        <th>Domingo ↕</th>
+
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Ana Garcia</th>
+                        <td rowspan="3" colspan="3">BAJA MÉDICA</td>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+
+                    </tr>
+                    <tr>
+                        <th>Luis Perez</th>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+
+                    </tr>
+                    <tr>
+                        <th>Marta Luisa II</th>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+
+                    </tr>
+                    <tr>
+                        <th>Joel Hertas</th>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                        <td rowspan="3" colspan="3">BAJA MÉDICA</td>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+
+                    </tr>
+                    <tr>
+                        <th>Pau Casado</th>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+
+                    </tr>
+                    <tr>
+                        <th>Eric Hidalgo</th>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                    </tr>
+                    <tr>
+                        <th>Adriano Bbito</th>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+
+                    </tr>
+                    <tr>
+                        <th>Gerard D Goat</th>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                    </tr>
+                    <tr>
+                        <th>Anotop At</th>
+                        <td colspan="7">NO DISPONIBLE - VACACIONES</td>
+                    </tr>
+                    <tr>
+                        <th>Ian Risco</th>
+                        <td colspan="7">NO DISPONIBLE - VACACIONES</td>
+                    </tr>
+                    <tr>
+                        <th>Marc Roca</th>
+                        <td>MAÑANA</td>
+                        <td>TARDE</td>
+                        <td>MAÑANA</td>
+                        <td colspan="3">BAJA MÉDICA</td>
+                        <td>TARDE</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </section>
+        <hr>
+        <section>
+            <h2>Gestió: Alta de Nou Treballador</h2>
+            <p>Formulario para registrar una nueva incorporación.</p>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Datos personales y laborales</legend>
+                    <p><label for="nombre">Nombre completo:</label> <input type="text" id="nombre" name="nombre" required></p>
+                    <p><label for="dni">DNI:</label> <input type="text" id="dni" name="dni"></p>
+                    <p><label for="telefono">Teléfono de contacto:</label> <input type="tel" id="telefono" name="telefono" required></p>
+                    <p><label for="nacimiento">Fecha de nacimiento:</label> <input type="date" id="nacimiento" name="nacimiento" required></p>
+                    <p><label for="departamento">Departamento asignado:</label> <select id="departamento" name="departamento" required><option value="">Selecciona</option><option>Grupo Técnico</option><option>Grupo Logística</option><option>Dept. Administración</option></select></p>
+                    <p><label for="cv">Currículum (PDF):</label> <input type="file" id="cv" name="cv" accept="application/pdf"></p>
+                    <button type="submit">Dar de alta</button> <button type="reset">Borrar</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>Cronos Staff Portal</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Coordinación de Escenarios</title>
+</head>
+
+<body>
+
+    <div>
+        <hr>
+            <h2>Escenarios - Adriano</h2>
+            <nav>
+                <a href="../index.html">Inicio</a>
+                <a href="./inventario.html">Inventario</a>
+                <a href="./rrhh.html">Recursos Humanos</a>
+                <a href="./seguretat.html">Seguretat</a>
+                <a href="./entradas.html">Entradas</a>
+            </nav>
+        <hr><br><br>
+    </div>
+
+    <main>
+
+        <section>
+
+            <h2>Tabla de horarios del sábado</h2>
+
+            <p>Horarios de las actuaciones del sábado.</p>
+
+            <table border="1">
+
+                <thead>
+                    <tr>
+                        <th>Hora ↑ ↓</th>
+                        <th>Escenario Principal ↑ ↓</th>
+                        <th>Artista ↑ ↓</th>
+                        <th>Técnico encargado ↑ ↓</th>
+                        <th>Escenario Alternativo ↑ ↓</th>
+                        <th>Prioridad ↑ ↓</th>
+                        <th>Descripción ↑ ↓</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>18:00-19:00</td>
+                        <td>Main Stage</td>
+                        <td rowspan="2">JC Reyes</td>
+                        <td>Adriano</td>
+                        <td>Stage 2</td>
+                        <td>Alta</td>
+                        <td>Problema eléctrico</td>
+                    </tr>
+
+                    <tr>
+                        <td>19:00-20:00</td>
+                        <td>Main Stage</td>
+                        <td>Adriano</td>
+                        <td>Stage 2</td>
+                        <td>Alta</td>
+                        <td>Continúa el problema eléctrico</td>
+                    </tr>
+
+                    <tr>
+                        <td>20:00-21:00</td>
+                        <td>Stage 2</td>
+                        <td rowspan="2">Michael Jackson</td>
+                        <td>Joel</td>
+                        <td>Stage 3</td>
+                        <td>Media</td>
+                        <td>Fallo de iluminación</td>
+                    </tr>
+
+                    <tr>
+                        <td>21:00-22:00</td>
+                        <td>Stage 2</td>
+                        <td>Joel</td>
+                        <td>Stage 3</td>
+                        <td>Media</td>
+                        <td>Revisión de focos</td>
+                    </tr>
+
+                    <tr>
+                        <td>22:00-23:00</td>
+                        <td>Main Stage</td>
+                        <td rowspan="2">Bob Marley</td>
+                        <td>Pau</td>
+                        <td>Stage 2</td>
+                        <td>Alta</td>
+                        <td>Problema de estructura</td>
+                    </tr>
+
+                    <tr>
+                        <td>23:00-00:00</td>
+                        <td>Main Stage</td>
+                        <td>Gerard</td>
+                        <td>Stage 2</td>
+                        <td>Alta</td>
+                        <td>Reparación de estructura</td>
+                    </tr>
+
+                    <tr>
+                        <td>00:00-01:00</td>
+                        <td>Stage 3</td>
+                        <td>Rels B</td>
+                        <td>Eric</td>
+                        <td>Stage 2</td>
+                        <td>Baja</td>
+                        <td>Revisión de sonido</td>
+                    </tr>
+
+                    <tr>
+                        <td>01:00-02:00</td>
+                        <td>Stage 2</td>
+                        <td>Bizarrap</td>
+                        <td>Pau</td>
+                        <td>Stage 3</td>
+                        <td>Media</td>
+                        <td>Problema de cableado</td>
+                    </tr>
+
+                    <tr>
+                        <td>02:00-03:00</td>
+                        <td>Main Stage</td>
+                        <td>Rihanna</td>
+                        <td>Eric</td>
+                        <td>Stage 2</td>
+                        <td>Baja</td>
+                        <td>Revisión técnica</td>
+                    </tr>
+
+                    <tr>
+                        <td>03:00-04:00</td>
+                        <td>Stage 3</td>
+                        <td>Saiko</td>
+                        <td>Gerard</td>
+                        <td>Main Stage</td>
+                        <td>Media</td>
+                        <td>Problema de conexión</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>Reportar Incidencia Técnica</h2>
+
+            <p>Formulario para comunicar problemas en los escenarios.</p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Datos de la incidencia</legend>
+
+                    <label for="hora">Hora afectada:</label>
+                    <input type="time" id="hora" name="hora" required>
+
+                    <br><br>
+
+                    <label for="escenario">Escenario afectado:</label>
+                    <select id="escenario" name="escenario" required>
+                        <option value="">Selecciona un escenario</option>
+                        <option>Main Stage</option>
+                        <option>Stage 2</option>
+                        <option>Stage 3</option>
+                    </select>
+
+                    <br><br>
+
+                    <label for="artista">Artista:</label>
+                    <input type="text" id="artista" name="artista" required>
+
+                    <br><br>
+
+                    <label for="alternativo">Escenario alternativo:</label>
+                    <select id="alternativo" name="alternativo" required>
+                        <option value="">Selecciona un escenario</option>
+                        <option>Main Stage</option>
+                        <option>Stage 2</option>
+                        <option>Stage 3</option>
+                    </select>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Detalles técnicos</legend>
+
+                    <p>Elementos afectados:</p>
+
+                    <input type="checkbox" id="sonido" name="elementos" value="Sonido">
+                    <label for="sonido">Sonido</label>
+
+                    <br>
+
+                    <input type="checkbox" id="iluminación" name="elementos" value="Iluminación">
+                    <label for="iluminación">Iluminación</label>
+
+                    <br>
+
+                    <input type="checkbox" id="estructura" name="elementos" value="Estructura">
+                    <label for="estructura">Estructura</label>
+
+                    <br>
+
+                    <input type="checkbox" id="cableado" name="elementos" value="Cableado">
+                    <label for="cableado">Cableado</label>
+
+                    <br><br>
+
+                    <label for="tecnico">Técnico encargado:</label>
+                    <input type="text" id="tecnico" name="tecnico"
+                    placeholder="Assignale la incidencia a un tecnico" required>
+
+                    <br><br>
+
+                    <p>Prioridad:</p>
+
+                    <input type="radio" id="alta" name="prioridad" value="Alta" required>
+                    <label for="alta">Alta</label>
+
+                    <br>
+
+                    <input type="radio" id="media" name="prioridad" value="Mediana">
+                    <label for="media">Mediana</label>
+
+                    <br>
+
+                    <input type="radio" id="baja" name="prioridad" value="Baja">
+                    <label for="baja">Baja</label>
+
+                    <br><br>
+
+                    <label for="descripcion">Descripción:</label>
+
+                    <br>
+
+                    <textarea id="descripcion" name="descripcion"
+                    rows="5" cols="40" required></textarea>
+
+                    <br><br>
+
+                    <button type="submit">Enviar incidencia</button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Cronos Staff Portal</p>
+    </footer>
+
+</body>
+</html>
